@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Face background -->
+    <path
+        android:fillColor="#FFD93D"
+        android:pathData="M100,30 C130,30 155,55 155,85 C155,115 130,140 100,140 C70,140 45,115 45,85 C45,55 70,30 100,30 Z" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,70 C85,70 88,73 88,78 C88,83 85,86 80,86 C75,86 72,83 72,78 C72,73 75,70 80,70 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M120,70 C125,70 128,73 128,78 C128,83 125,86 120,86 C115,86 112,83 112,78 C112,73 115,70 120,70 Z" />
+
+    <!-- Pupils -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M76,78 C76,76 78,74 80,74 C82,74 84,76 84,78 C84,80 82,82 80,82 C78,82 76,80 76,78 Z" />
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M116,78 C116,76 118,74 120,74 C122,74 124,76 124,78 C124,80 122,82 120,82 C118,82 116,80 116,78 Z" />
+
+    <!-- Nose -->
+    <path
+        android:fillColor="#FFB347"
+        android:pathData="M100,85 L105,95 L95,95 Z" />
+
+    <!-- Mouth -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M85,105 C90,110 110,110 115,105 C115,107 110,112 100,112 C90,112 85,107 85,105 Z" />
+
+    <!-- Hair -->
+    <path
+        android:fillColor="#8B4513"
+        android:pathData="M75,35 C70,25 80,20 85,30 C90,25 100,20 105,30 C110,25 120,20 125,30 C130,35 125,45 120,40 C115,35 105,30 100,35 C95,30 85,25 80,30 C75,35 70,40 75,35 Z" />
+</vector>
